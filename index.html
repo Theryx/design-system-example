@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Navigation System</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="top-nav" aria-label="Primary">
+      <div class="brand">Design System</div>
+      <nav>
+        <ul>
+          <li><a href="#overview" class="active">Overview</a></li>
+          <li><a href="#foundations">Foundations</a></li>
+          <li><a href="#web-navigation">Web</a></li>
+          <li><a href="#mobile-navigation">Mobile</a></li>
+          <li><a href="#rules">Best Practices</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <div class="layout">
+      <aside class="sidebar" aria-label="Section navigation">
+        <button id="sidebarToggle" class="sidebar-toggle" type="button">Collapse</button>
+        <ul>
+          <li><a href="#top-nav-bar" class="active">Top Navigation Bar</a></li>
+          <li><a href="#sidebar-navigation">Sidebar Navigation</a></li>
+          <li><a href="#pagination">Pagination</a></li>
+          <li><a href="#app-bar">App Bar</a></li>
+          <li><a href="#bottom-navigation">Bottom Navigation</a></li>
+          <li><a href="#menu-sheet">Menu / Sheet</a></li>
+        </ul>
+      </aside>
+
+      <main>
+        <section id="overview" class="card">
+          <h1>Navigation System</h1>
+          <p class="subtitle">Unified navigation components for Web and Mobile products.</p>
+          <hr />
+          <p>
+            This documentation defines the navigation patterns used across our product. It ensures
+            consistency between Web and Mobile interfaces and provides direct access to the Figma
+            source components.
+          </p>
+          <dl class="meta-grid">
+            <div>
+              <dt>Owner</dt>
+              <dd>Design Team</dd>
+            </div>
+            <div>
+              <dt>Version</dt>
+              <dd>1.0</dd>
+            </div>
+            <div>
+              <dt>Last Updated</dt>
+              <dd>[Add Date]</dd>
+            </div>
+          </dl>
+        </section>
+
+        <section id="foundations" class="card">
+          <h2>Foundations</h2>
+          <article>
+            <h3>Breakpoints</h3>
+            <ul>
+              <li>Mobile: 0px – 767px</li>
+              <li>Tablet: 768px – 1023px</li>
+              <li>Desktop: 1024px+</li>
+            </ul>
+          </article>
+          <article>
+            <h3>Spacing Scale</h3>
+            <ul>
+              <li>4px base system</li>
+              <li>8px / 12px / 16px / 24px / 32px spacing increments</li>
+            </ul>
+          </article>
+          <article>
+            <h3>Typography</h3>
+            <ul>
+              <li>Navigation Labels: Medium weight</li>
+              <li>Active State: Semi-bold</li>
+              <li>Meta / Secondary: Regular</li>
+            </ul>
+          </article>
+        </section>
+
+        <section id="web-navigation" class="card">
+          <h2>Web Navigation</h2>
+
+          <article id="top-nav-bar">
+            <h3>Top Navigation Bar</h3>
+            <p><strong>Purpose:</strong> Primary navigation for desktop layouts.</p>
+            <p><strong>When to Use:</strong></p>
+            <ul>
+              <li>Main product sections</li>
+              <li>High-level route switching</li>
+            </ul>
+            <p><strong>Variants:</strong> Default, Hover, Active, With Dropdown</p>
+            <p><strong>Behavior:</strong> Sticky on scroll, max 5 primary items.</p>
+            <p><strong>Figma Component:</strong> <a href="#">[Insert Figma Node Link]</a></p>
+          </article>
+
+          <article id="sidebar-navigation">
+            <h3>Sidebar Navigation</h3>
+            <p><strong>Purpose:</strong> Persistent navigation for dashboard-style layouts.</p>
+            <p><strong>When to Use:</strong></p>
+            <ul>
+              <li>Multi-level products</li>
+              <li>Data-heavy interfaces</li>
+            </ul>
+            <p><strong>Variants:</strong> Expanded, Collapsed, Active item</p>
+            <p><strong>Behavior:</strong> Collapsible and scrollable for overflow content.</p>
+            <p><strong>Figma Component:</strong> <a href="#">[Insert Figma Node Link]</a></p>
+          </article>
+
+          <article id="pagination">
+            <h3>Pagination</h3>
+            <p><strong>Purpose:</strong> Navigating large datasets.</p>
+            <p><strong>Variants:</strong> Default, Disabled, Compact</p>
+            <p><strong>Behavior:</strong> Max 7 visible page numbers with responsive adjustment.</p>
+            <p><strong>Figma Component:</strong> <a href="#">[Insert Figma Node Link]</a></p>
+            <div class="pagination" aria-label="Pagination example">
+              <button disabled>Prev</button>
+              <button class="current">1</button>
+              <button>2</button>
+              <button>3</button>
+              <button>4</button>
+              <button>5</button>
+              <button>6</button>
+              <button>7</button>
+              <button>Next</button>
+            </div>
+          </article>
+        </section>
+
+        <section id="mobile-navigation" class="card">
+          <h2>Mobile Navigation</h2>
+
+          <article id="app-bar">
+            <h3>App Bar</h3>
+            <p><strong>Purpose:</strong> Top-level navigation and contextual actions.</p>
+            <p><strong>Variants:</strong> Default, With Back Button, With Action Icons</p>
+            <p><strong>Behavior:</strong> Fixed to top, height 56px.</p>
+            <p><strong>Figma Component:</strong> <a href="#">[Insert Figma Node Link]</a></p>
+          </article>
+
+          <article id="bottom-navigation">
+            <h3>Bottom Navigation</h3>
+            <p><strong>Purpose:</strong> Primary navigation for mobile.</p>
+            <p><strong>Rules:</strong> 3–5 items max, icon + label required.</p>
+            <p><strong>Variants:</strong> Default, Active</p>
+            <p><strong>Behavior:</strong> Fixed to bottom and safe-area aware.</p>
+            <p><strong>Figma Component:</strong> <a href="#">[Insert Figma Node Link]</a></p>
+          </article>
+
+          <article id="menu-sheet">
+            <h3>Menu / Sheet</h3>
+            <p><strong>Purpose:</strong> Secondary navigation and overflow actions.</p>
+            <p><strong>Variants:</strong> Full height, Half sheet, Action list</p>
+            <p><strong>Behavior:</strong> Slide-in animation and dismiss on outside tap.</p>
+            <p><strong>Figma Component:</strong> <a href="#">[Insert Figma Node Link]</a></p>
+          </article>
+        </section>
+
+        <section id="rules" class="card">
+          <h2>Rules &amp; Best Practices</h2>
+          <div class="two-col">
+            <article>
+              <h3>Do</h3>
+              <ul>
+                <li>Keep navigation predictable</li>
+                <li>Maintain consistent item spacing</li>
+                <li>Use clear active states</li>
+              </ul>
+            </article>
+            <article>
+              <h3>Don't</h3>
+              <ul>
+                <li>Mix bottom navigation with sidebar at same hierarchy</li>
+                <li>Exceed recommended item limits</li>
+                <li>Use navigation for primary actions</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <section id="versioning" class="card">
+          <h2>Versioning</h2>
+          <p>Document all updates with version increments.</p>
+          <ul>
+            <li>v1.0 – Initial release</li>
+            <li>v1.1 – Added collapsible sidebar</li>
+          </ul>
+        </section>
+      </main>
+    </div>
+
+    <nav class="mobile-bottom-nav" aria-label="Mobile bottom navigation example">
+      <a href="#overview" class="active"><span>🏠</span><small>Home</small></a>
+      <a href="#web-navigation"><span>🧭</span><small>Web</small></a>
+      <a href="#mobile-navigation"><span>📱</span><small>Mobile</small></a>
+      <a href="#rules"><span>✅</span><small>Rules</small></a>
+    </nav>
+
+    <script src="script.js"></script>
+  </body>
+</html>
